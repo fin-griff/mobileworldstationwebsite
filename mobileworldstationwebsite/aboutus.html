@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Mobile World Station</title>
+        <link rel="stylesheet" type="text/css" href="style.css" charset="UTF-8">
+    </head>
+    <body>
+        <header>
+            <div class="header">
+                <div class="logo"> <!-- the Logo -->
+                    <img src="website logo.png" alt="Mobile World Station Logo">
+                </div>
+                <!-- Navigation -->
+                <div class="header-nav">
+                    <h1>Mobile World Station Webshop</h1>
+                    <nav>
+                        <a href="index.html">Home</a>
+                        <a class="currentpage" href="#">About us</a>
+                        <a href="phonelist.html">Phones</a>
+                        <a href="accessories.html">Accessories</a>
+                        <a href="services.html">Services</a>
+                        <a href="contact.html">Contact</a>
+                        <a href="feedback.html">Feedback Form</a>
+                    </nav>
+                </div> <!-- Accessibility change, button -->
+                <div class="header-search"><button type="button" class="accessibleButton" onclick="fontSize()">Enlarge font</button></div>
+            </div>
+        </header>
+        <main>
+            <div>
+                <table>
+                    <tr>
+                        <td style="vertical-align: top;">
+                            <img class="store-front" src="store images/store front.jpg" alt="store front">
+                            <img class="store-inside1" src="store images/store inside.jpg" alt="store inside 1">   
+                        </td>
+                        <td class="fontsize">
+                            <p>Welcome to Mobile World Station &#45; your one-stop solution for everything mobile. Nestled in the heart of Shooters Hill, 
+                                we are a family-owned mobile phone shop passionately committed to delivering top-notch products and unmatched customer 
+                                service. While our legacy is rooted in our community, we're excited to embrace the digital era and extend our reach through our brand 
+                                new website</p>
+                            <p>Our goal at Mobile World Station is to connect our customers with the power of mobile technology. We believe in the transformative
+                               potential of technology to uplift lives and create opportunities, and we work tirelessly to help our customers harness that power.</p>
+                            <p>At Mobile World Station, we stock an extensive range of the latest mobile phones from leading brands, catering to all budgets
+                                and needs. We understand that a phone isn't just a device—it's an essential tool that helps you navigate your world, whether you're
+                                 communicating with loved ones, running a business, or simply capturing precious moments.</p>
+                            <p>But our services go beyond just selling mobile phones. We also offer a wide array of phone accessories to complement and protect
+                                    your device. From stylish phone cases and sturdy screen protectors to cutting-edge earbuds and portable chargers, we have you covered.</p>
+                            <p>Our range of services includes:</p>
+                            <li><b>Sales of New and Used Mobile </b> We offer a broad selection of smartphones, feature phones, and refurbished phones from top manufacturers.</li>
+                            <li><b>Phone Accessories:</b> Our inventory includes cases, screen protectors, chargers, headphones, Bluetooth devices, and much more.</li>
+                            <li><b>Phone Repair Services:</b> Our experienced technicians can fix a variety of phone issues, from broken screens and battery replacement
+                                   to software issues and more.</li>
+                            <li><b>Trade-In and Upgrade Services:</b> We offer fair and competitive rates for your old phones and can help you upgrade to the latest models seamlessly.</li>
+                            <li><b>Prepaid and Postpaid Mobile Plans:</b> We partner with reputable network providers to bring you a range of mobile plans that suit your needs and budget.</li>
+                            <li><b>Personalized Consultation:</b> Our expert team is ready to guide you through the process of choosing the right device and plan based on your specific requirements
+                                and preferences.</li>
+                            <p>We take immense pride in our personalized approach to customer service. Our team is not only well-versed in the latest mobile technology trends but is also focused
+                                on building lasting relationships with our customers. We are here to understand your needs, guide you through your choices, and ensure you leave with a solution
+                                that fits you perfectly.</p>
+                            <p>So, whether you're tech-savvy and on the hunt for the latest gadget, or you're buying your first mobile phone, Mobile World Station is here to make your journey
+                               easy and enjoyable. From our family to yours, we look forward to welcoming you, both at our Shooters Hill shop and here, on our new website.</p>
+                            <p>Thank you for choosing Mobile World Station &#45; your world of mobile solutions.</p>
+                        </td>
+                        <td style="vertical-align: top;">
+                            <img class="store-inside2" src="store images/store inside 2.jpg" alt="store inside 2">
+                            <img class="store-inside3" src="store images/store inside 3.jpg" alt="store inside 3">                             
+                        </td>
+                    </tr>
+                </table>
+            </div>
+
+
+        </main>
+        <footer>
+            <p>&copy; 2023 Mobile World Station. All Rights Reserved.</p>
+        </footer>
+    </body>
+    <!-- Accessibility change, javascript -->
+    <script>
+        var isFontSizeLarger = false;
+
+        function fontSize() {
+            var element = document.querySelector('.fontsize');
+
+            if (isFontSizeLarger == false) {
+                element.style.fontSize = 'xx-large';
+                isFontSizeLarger = true;
+            } else {
+                element.style.fontSize = 'medium';
+                isFontSizeLarger = false;
+            }
+        }
+    </script>
+</html>
